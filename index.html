@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html class="light" lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Department of IoT with AI | GM University</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "on-primary-container": "#da8481",
+                        "on-surface": "#191c1d",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#534342",
+                        "error": "#ba1a1a",
+                        "primary": "#3f0a0c",
+                        "primary-container": "#5b1f1f",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "tertiary": "#00231d",
+                        "on-primary-fixed-variant": "#743231",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#d9c1bf",
+                        "inverse-primary": "#ffb3b0",
+                        "on-primary-fixed": "#3c070a",
+                        "surface": "#f8f9fa",
+                        "deep-maroon": "#5B1F1F",
+                        "secondary-fixed": "#ffdf96",
+                        "outline": "#867271",
+                        "secondary-fixed-dim": "#eac25b",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad8",
+                        "surface-container": "#edeeef",
+                        "on-secondary-container": "#755900",
+                        "on-tertiary-fixed": "#00201b",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed": "#251a00",
+                        "tertiary-fixed": "#baede1",
+                        "surface-tint": "#914947",
+                        "stone-gray": "#E9ECEF",
+                        "ink-black": "#1A1A1A",
+                        "inverse-surface": "#2e3132",
+                        "tertiary-fixed-dim": "#9ed1c5",
+                        "secondary": "#765a00",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-container": "#003a32",
+                        "on-secondary-fixed-variant": "#5a4400",
+                        "background": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-fixed-variant": "#1d4f46",
+                        "on-tertiary": "#ffffff",
+                        "paper-white": "#FFFFFF",
+                        "secondary-container": "#fcd269",
+                        "maritime-gold": "#ECC35C",
+                        "on-tertiary-container": "#73a49a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-lg": "64px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["poppins"],
+                        "caption": ["poppins"],
+                        "display-lg-mobile": ["literata"],
+                        "display-lg": ["literata"],
+                        "body-lg": ["poppins"],
+                        "headline-sm": ["literata"],
+                        "headline-md": ["literata"],
+                        "label-md": ["poppins"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "caption": ["12px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "400"
+                        }],
+                        "display-lg-mobile": ["32px", {
+                            "lineHeight": "1.2",
+                            "fontWeight": "700"
+                        }],
+                        "display-lg": ["48px", {
+                            "lineHeight": "1.1",
+                            "letterSpacing": "-0.02em",
+                            "fontWeight": "700"
+                        }],
+                        "body-lg": ["18px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "headline-sm": ["24px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "600"
+                        }],
+                        "headline-md": ["32px", {
+                            "lineHeight": "1.3",
+                            "fontWeight": "600"
+                        }],
+                        "label-md": ["14px", {
+                            "lineHeight": "1.2",
+                            "letterSpacing": "0.05em",
+                            "fontWeight": "600"
+                        }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(63, 10, 12, 0.9) 30%, rgba(63, 10, 12, 0.4) 100%);
+        }
+        
+        .gold-divider {
+            height: 2px;
+            width: 80px;
+            background-color: #ECC35C;
+        }
+        
+        .bento-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+    <!-- TopNavBar (Shared Component) -->
+    <nav class="fixed top-0 w-full z-50 bg-primary dark:bg-deep-maroon shadow-md border-b-4 border-maritime-gold h-20 transition-all duration-300">
+        <div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-full">
+            <div class="flex items-center gap-4">
+                <div class="flex flex-col leading-tight">
+                    <span class="font-headline-sm text-headline-sm font-bold text-white tracking-tight">GM University</span>
+                    <span class="font-label-md text-label-md text-maritime-gold uppercase tracking-widest">Department of IoT and AI</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-stack-md"><a class="font-label-md text-label-md text-maritime-gold border-b-2 border-maritime-gold pb-1 transition-transform active:scale-95" href="index.html">Home</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200"
+                    href="faculty.html">Faculty &amp; HOD</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200" href="labs.html">Labs</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200"
+                    href="research.html">Research</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200" href="admissions.html">Admissions</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200"
+                    href="campus.html">Campus</a><a class="font-label-md text-label-md text-white opacity-90 hover:opacity-100 hover:text-maritime-gold transition-colors duration-200" href="alumni.html">Alumni</a></div>
+            <div class="flex items-center gap-4">
+                <a class="bg-maritime-gold text-ink-black px-6 py-2 rounded-lg font-label-md text-label-md hover:bg-secondary-container transition-all active:scale-95 font-bold" href="applynow.html">Apply Now</a>
+                <div class="md:hidden text-white">
+                    <span class="material-symbols-outlined">menu</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-[85vh] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="GM University Campus" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuiqzWtcUjLXAS-2M_gXTmDf6kFf2KvUsx3SRiXHdikGbTS9dqZ-GTI5px9Ag_9lZKi3tzb0mQBxhFgxVKgEq89-82Z91vSDOM_IYRTw4vRqSu0aYAX29X4EzKsskpODB34E3SWjRcW10rYITo3zMYSMr83CYEtvt3JQjP-kXrIk5absMNmyWyS-YF3Zon4iMTlUf5R1XnC5zl3tJ8IAVEAjK-EFQWwXwjKL1c8xodBPJZScvUTTs5e6NH5">
+                <div class="hero-overlay absolute inset-0"></div>
+            </div>
+            <div class="relative z-10 max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+                <div class="lg:col-span-8 text-white">
+                    <div class="flex items-center gap-4 mb-stack-sm">
+                        <div class="gold-divider"></div>
+                        <span class="font-label-md text-label-md uppercase tracking-widest text-maritime-gold">Department of IoT and AI</span>
+                    </div>
+                    <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-md">Pioneering the Future with IoT and AI.</h1>
+                    <p class="font-body-lg text-body-lg mb-stack-lg max-w-2xl opacity-90 leading-relaxed">
+                        Welcome to the nexus of connectivity and intelligence. Our department empowers students to build the next generation of smart systems, merging Internet of Things architecture with advanced Artificial Intelligence.
+                    </p>
+                    <div class="flex flex-wrap gap-stack-sm">
+                        <button class="bg-maritime-gold text-ink-black px-8 py-4 rounded font-label-md text-label-md font-bold uppercase transition-transform hover:-translate-y-1 active:scale-95 shadow-lg">Explore Department Programs</button>
+                        <button class="bg-transparent border border-white text-white px-8 py-4 rounded font-label-md text-label-md font-bold uppercase hover:bg-white hover:text-deep-maroon transition-all">Research Brochure</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Why Choose Us / Stats Section -->
+        <section class="py-stack-lg bg-paper-white relative">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center mb-stack-lg max-w-3xl mx-auto">
+                    <h2 class="font-headline-md text-headline-md text-deep-maroon mb-stack-sm">Departmental Excellence in Intelligent Systems</h2>
+                    <p class="text-on-surface-variant font-body-md text-body-md">We blend rigorous academic theory with hands-on industrial application, setting the benchmark for AI-driven IoT education within the region.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Stat Card 1 -->
+                    <div class="p-stack-md border border-stone-gray text-center relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-maritime-gold"></div>
+                        <span class="material-symbols-outlined text-4xl text-deep-maroon mb-4">memory</span>
+                        <div class="font-display-lg text-deep-maroon mb-2">500+</div>
+                        <div class="font-label-md text-label-md uppercase tracking-wider text-outline">Department Projects</div>
+                        <p class="mt-4 text-body-md text-on-surface-variant px-4">From smart city prototypes to edge-computing healthcare devices developed in our specialized labs.</p>
+                    </div>
+                    <!-- Stat Card 2 -->
+                    <div class="p-stack-md border border-stone-gray text-center relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-maritime-gold"></div>
+                        <span class="material-symbols-outlined text-4xl text-deep-maroon mb-4">psychology</span>
+                        <div class="font-display-lg text-deep-maroon mb-2">40+</div>
+                        <div class="font-label-md text-label-md uppercase tracking-wider text-outline">IoT &amp; AI Specialists</div>
+                        <p class="mt-4 text-body-md text-on-surface-variant px-4">A faculty of experts dedicated exclusively to machine learning and neural network integration.</p>
+                    </div>
+                    <!-- Stat Card 3 -->
+                    <div class="p-stack-md border border-stone-gray text-center relative overflow-hidden group">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-maritime-gold"></div>
+                        <span class="material-symbols-outlined text-4xl text-deep-maroon mb-4">settings_input_antenna</span>
+                        <div class="font-display-lg text-deep-maroon mb-2">12</div>
+                        <div class="font-label-md text-label-md uppercase tracking-wider text-outline">Specialized Labs</div>
+                        <p class="mt-4 text-body-md text-on-surface-variant px-4">Department-exclusive facilities for 5G connectivity, autonomous robotics, and edge testing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Latest News Section -->
+        <section class="py-stack-lg bg-surface">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="flex justify-between items-end mb-stack-md">
+                    <div>
+                        <div class="gold-divider mb-2"></div>
+                        <h2 class="font-headline-md text-headline-md text-ink-black">Departmental Innovations</h2>
+                    </div>
+                    <a class="font-label-md text-label-md text-deep-maroon flex items-center gap-1 hover:underline" href="#">All Department News <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-full">
+                    <!-- Main News Story -->
+                    <div class="md:col-span-8 group relative overflow-hidden rounded-lg shadow-sm bg-white bento-card" style="border-color: rgb(233, 236, 239);">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 h-full">
+                            <div class="h-64 lg:h-full relative">
+                                <img alt="IoT Research Center - Leadership Signing Ceremony" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLtIEO4Hc2lymM2IqFslZqDFW0gz04X3hjQLudUHvIv35dPo9fEIzqKiYj25v5iD2HlC9lfvzIzjOwZ6vtfObah_kDW-tsqe9s0kgoDEwgyTZ7WQDpZyOuhQkkyulGui0HjKl-PZmaiEDPoWxt4kGWYgp_TfjIyFEbpDxCzqQEuQ4GakZ4nXWekaaqC0UJbAJ0mMz23m4I1Bn2dvA5Lh90w4qL3m4GIFvBvlceSaNtF3jHWAQ58Hcp8wR0Td">
+                            </div>
+                            <div class="p-stack-md flex flex-col justify-center">
+                                <span class="inline-block px-3 py-1 bg-primary-fixed text-on-primary-fixed text-caption rounded-full mb-4 w-fit">Departmental Breakthrough</span>
+                                <h3 class="font-headline-sm text-headline-sm text-deep-maroon mb-4 leading-tight">IoT Department Launches Neural-Edge Initiative</h3>
+                                <p class="text-body-md text-on-surface-variant mb-stack-sm">Our new department center focuses on deploying AI models directly onto low-power IoT sensors for real-time industrial monitoring.</p>
+                                <span class="text-caption text-outline font-label-md">November 12, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Secondary News Stories -->
+                    <div class="md:col-span-4 flex flex-col gap-gutter">
+                        <div class="bg-white p-stack-sm border border-stone-gray rounded-lg shadow-sm bento-card flex-1">
+                            <div class="relative h-40 overflow-hidden mb-4 rounded">
+                                <img alt="AI Hackathon Winners" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLunEzECPsMR54UG1Rtlx7WY7GOHcMP40Y90mBnxpfq5gJdGbo-Re7D8jQEKRgGWr_AFpygSyWd1EUc__91tGX5B0trH8Z6umnGbacHeoy9dTyKkohYG1PLYHEgN8kFs--KF4HICkgQRY-4H-ro3fiYFTNAIYCdMxvY6YuLpeenPj5GxRRPDRUYQxXr4xYqZdXAxLVVDGRNgHrPoRNlgm3alrx7k758uTBfSdcyHqrAJOLnTpX9U-6mHx65Q">
+                            </div>
+                            <span class="text-maritime-gold font-label-md text-caption uppercase tracking-wider mb-2 block">Hackathons</span>
+                            <h4 class="font-body-lg font-bold text-deep-maroon mb-2">Department IoT-AI Summit 2024</h4>
+                            <p class="text-caption text-on-surface-variant line-clamp-2">Our students and faculty gather to solve urban connectivity challenges using cutting-edge machine learning.</p>
+                        </div>
+                        <div class="bg-deep-maroon p-stack-sm rounded-lg shadow-sm bento-card text-white flex-1 flex flex-col justify-center relative overflow-hidden">
+                            <!-- Subtle Pattern Overlay -->
+                            <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ECC35C 0.5px, transparent 0.5px); background-size: 10px 10px;"></div>
+                            <h4 class="font-body-lg font-bold text-maritime-gold mb-2 relative z-10">Department Insight</h4>
+                            <p class="text-body-md mb-4 relative z-10 italic">"The future isn't just connected—it's cognitively aware. We teach systems to see, hear, and understand within our specialized labs."</p>
+                            <span class="font-label-md text-caption uppercase relative z-10">— Head, Department of IoT with AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Faculty & Student Spotlight -->
+        <section class="py-stack-lg bg-paper-white">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+                    <div>
+                        <img alt="Department Faculty and Students Collaborating" class="rounded-lg shadow-lg w-full" src="https://lh3.googleusercontent.com/aida/AP1WRLu2BlqG1x_3QNTXB1-yO4PpkSKXuK5VY0bfRkOcabqHvvfOzDOgYAct7rJSVQIZQfM5ATjdDGaouxkiA3PQrtVW0ZHY7qYj8gZJbi1tgDw05ZUGfVYH5IqEuSGZkLzTvMDP782XUXVlF3rUWloAbR6OJYOYIJ2wU6SMFno6YaF6nMi6gKJL0oCGF7KEV9v-Lq0uQR0RDZ9uJfMYlaob0tGecpzSp6xfRLGJmBC0NFKPcMe6iFQNTg0ZaySv">
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <div class="gold-divider"></div>
+                        <h2 class="font-headline-md text-headline-md text-deep-maroon">Our Academic Community</h2>
+                        <p class="text-body-lg text-on-surface-variant">
+                            At the Department of IoT with AI, our faculty leads the way in transformative research. We foster an environment where academic rigor meets practical innovation, preparing students for the evolving landscape of intelligent systems.
+                        </p>
+                        <p class="text-body-md text-on-surface-variant">
+                            From undergraduate projects to doctoral research, every member of our department contributes to a legacy of technical excellence and visionary leadership in the field of connected intelligence.
+                        </p>
+                        <button class="w-fit bg-primary text-white px-6 py-3 rounded font-label-md hover:bg-deep-maroon transition-colors">Meet our Department Faculty</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Call to Action -->
+        <section class="bg-deep-maroon py-stack-lg text-white text-center relative overflow-hidden">
+            <div class="max-w-3xl mx-auto px-gutter relative z-10">
+                <h2 class="font-display-lg text-display-lg mb-stack-sm">Code the Future. Connect the World.</h2>
+                <p class="font-body-lg text-body-lg mb-stack-md opacity-90">Applications for the Department of IoT &amp; AI Specialization (Fall 2025) are now open. Join the leaders of the digital transformation.</p>
+                <div class="flex flex-wrap justify-center gap-stack-sm">
+                    <button class="bg-maritime-gold text-ink-black px-10 py-4 rounded font-bold uppercase shadow-xl hover:bg-secondary-container transition-all">Apply to IoT Programs</button>
+                    <button class="bg-transparent border-2 border-white text-white px-10 py-4 rounded font-bold uppercase hover:bg-white hover:text-deep-maroon transition-all">Contact Department</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer (Shared Component) -->
+    <footer class="bg-ink-black dark:bg-on-background border-t-2 border-maritime-gold py-stack-lg">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="flex flex-col gap-4">
+                <div class="flex flex-col">
+                    <span class="font-headline-sm text-headline-sm text-maritime-gold font-bold">GM University</span>
+                    <span class="font-label-md text-white text-xs uppercase tracking-widest opacity-80">Dept. of IoT and AI</span>
+                </div>
+                <p class="font-body-md text-body-md text-stone-gray max-w-xs">
+                    Advancing the frontiers of digital intelligence through IoT excellence, AI research, and visionary technical leadership within our department.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="flex flex-col gap-2">
+                    <h5 class="text-white font-label-md mb-2">Department Links</h5>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">IoT Labs</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">AI Research</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">Robotics Center</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">Faculty Directory</a>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h5 class="text-white font-label-md mb-2">Student Life</h5>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">IoT Society</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">Placements</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">Hackathons</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold" href="#">Innovation Hub</a>
+                </div>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h5 class="text-white font-label-md mb-2">Department Newsletter</h5>
+                <p class="text-caption text-stone-gray mb-2">Get the latest insights on IoT and AI trends directly from our department's labs.</p>
+                <div class="flex">
+                    <input class="bg-white border-0 px-4 py-2 w-full rounded-l focus:ring-2 focus:ring-maritime-gold" placeholder="Email Address" type="email">
+                    <button class="bg-maritime-gold text-ink-black px-4 py-2 rounded-r hover:bg-secondary-container transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+                </div>
+                <div class="flex gap-4 mt-2">
+                    <span class="material-symbols-outlined text-stone-gray hover:text-maritime-gold cursor-pointer">hub</span>
+                    <span class="material-symbols-outlined text-stone-gray hover:text-maritime-gold cursor-pointer">code</span>
+                    <span class="material-symbols-outlined text-stone-gray hover:text-maritime-gold cursor-pointer">sensors</span>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter mt-stack-md pt-8 border-t border-stone-gray/10 text-center">
+            <p class="font-caption text-caption text-stone-gray">© 2024 GM University | Department of IoT and AI. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        // Simple scroll interaction for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+
+        // Hover animation for bento cards
+        document.querySelectorAll('.bento-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.borderColor = '#ECC35C';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.borderColor = '#E9ECEF';
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
