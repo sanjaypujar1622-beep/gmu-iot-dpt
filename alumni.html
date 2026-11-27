@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Alumni Success | GM University IoT &amp; AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#534342",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-fixed": "#00201b",
+                        "on-surface": "#191c1d",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9fa",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#73a49a",
+                        "ink-black": "#1A1A1A",
+                        "on-primary-container": "#da8481",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary": "#765a00",
+                        "stone-gray": "#E9ECEF",
+                        "tertiary-container": "#003a32",
+                        "on-primary-fixed": "#3c070a",
+                        "on-tertiary-fixed-variant": "#1d4f46",
+                        "surface": "#f8f9fa",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-container": "#755900",
+                        "tertiary-fixed-dim": "#9ed1c5",
+                        "secondary-fixed-dim": "#eac25b",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#251a00",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#5b1f1f",
+                        "maritime-gold": "#ECC35C",
+                        "primary": "#3f0a0c",
+                        "on-secondary-fixed-variant": "#5a4400",
+                        "outline": "#867271",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "tertiary-fixed": "#baede1",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdf96",
+                        "surface-tint": "#914947",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8f9fa",
+                        "inverse-surface": "#2e3132",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary-fixed-variant": "#743231",
+                        "surface-container": "#edeeef",
+                        "outline-variant": "#d9c1bf",
+                        "tertiary": "#00231d",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed": "#ffdad8",
+                        "paper-white": "#FFFFFF",
+                        "deep-maroon": "#5B1F1F",
+                        "secondary-container": "#fcd269",
+                        "inverse-primary": "#ffb3b0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "stack-sm": "16px",
+                        "stack-lg": "64px",
+                        "stack-md": "32px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Literata"],
+                        "display-lg-mobile": ["Literata"],
+                        "headline-md": ["Literata"],
+                        "display-lg": ["Literata"],
+                        "body-md": ["Poppins"],
+                        "label-md": ["Poppins"],
+                        "caption": ["Poppins"],
+                        "body-lg": ["Poppins"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "600"
+                        }],
+                        "display-lg-mobile": ["32px", {
+                            "lineHeight": "1.2",
+                            "fontWeight": "700"
+                        }],
+                        "headline-md": ["32px", {
+                            "lineHeight": "1.3",
+                            "fontWeight": "600"
+                        }],
+                        "display-lg": ["48px", {
+                            "lineHeight": "1.1",
+                            "letterSpacing": "-0.02em",
+                            "fontWeight": "700"
+                        }],
+                        "body-md": ["16px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "label-md": ["14px", {
+                            "lineHeight": "1.2",
+                            "letterSpacing": "0.05em",
+                            "fontWeight": "600"
+                        }],
+                        "caption": ["12px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "400"
+                        }],
+                        "body-lg": ["18px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        
+        .spotlight-card {
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        
+        .spotlight-card:hover {
+            transform: translateY(-8px);
+            border-color: #ECC35C;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md">
+    <!-- TopNavBar -->
+    <header class="bg-primary dark:bg-primary fixed top-0 w-full z-50 border-b-2 border-maritime-gold shadow-sm">
+        <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-16">
+            <div class="font-headline-sm text-headline-sm font-bold text-white">GM University</div>
+            <nav class="hidden md:flex gap-8 items-center h-full">
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="index.html">Home</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="index.html">Programs</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="faculty.html">Faculty &amp; HOD</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="labs.html">Labs</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="research.html">Research</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200 cursor-pointer active:opacity-80" href="admissions.html">Admissions</a>
+                <a class="font-label-md text-label-md text-maritime-gold border-b-2 border-maritime-gold pb-1 cursor-pointer active:opacity-80" href="alumni.html">Alumni</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a class="bg-maritime-gold text-ink-black px-4 py-2 font-label-md text-label-md rounded-lg hover:bg-opacity-90 transition-all" href="applynow.html">Apply Now</a>
+            </div>
+        </div>
+    </header>
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="relative h-[600px] flex items-center overflow-hidden bg-primary">
+            <div class="absolute inset-0 z-0 opacity-40">
+                <img class="w-full h-full object-cover" data-alt="A grand university graduation ceremony set in a historic academic hall with dark wood paneling and warm, ambient lighting. Graduates in deep maroon and gold robes are seen tossing their caps in a cinematic, celebratory moment that evokes prestige and intellectual achievement. The atmosphere is filled with a sense of tradition and the beginning of a successful global journey."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuACj4vVYbvVAAD5wY0-NwKl3NvzaH5eVAOBF6Bjr2xA5LGWiSCiUXeQnnZka0-ZBUjea5Wh--2tTiKJKCWSD5obAwIHl5uzqQHmqM8MYG73wgASKJ17JAac0WPD2-hIzuypheVNA-2OAkG4DVe_JPeIW_s_QyXP_uXRwjcV_7xp2InH9-fLBaV1Ikbjg_0gmItIf284JYEPMJRFXO91DTlp3RybSosWthvgPaaBGAk0bsl0xvRqoAQoGdwLdURHpAB2GzPzRT7Z05Ly"
+                />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+            </div>
+            <div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+                <div class="max-w-2xl">
+                    <span class="text-maritime-gold font-label-md text-label-md tracking-widest uppercase mb-4 block">Legacy of Excellence</span>
+                    <h1 class="font-display-lg text-display-lg text-white mb-6">Our Global Alumni Network</h1>
+                    <p class="font-body-lg text-body-lg text-white/90 mb-8 leading-relaxed">
+                        From Silicon Valley to Research Labs in Zurich, our graduates from the Department of IoT &amp; AI are engineering the digital transformation of the 21st century. Join a community of visionaries, leaders, and technical pioneers.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="bg-maritime-gold text-ink-black px-8 py-3 rounded font-label-md text-label-md hover:bg-[#d4af37] transition-all">Explore Outcomes</button>
+                        <button class="border border-white text-white px-8 py-3 rounded font-label-md text-label-md hover:bg-white/10 transition-all">Alumni Portal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Alumni Spotlights -->
+        <section class="py-stack-lg bg-white">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center mb-stack-md">
+                    <h2 class="font-headline-md text-headline-md text-primary mb-2">Alumni Spotlights</h2>
+                    <div class="w-16 h-1 bg-maritime-gold mx-auto"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Alumni 1 -->
+                    <div class="spotlight-card bg-white border border-stone-gray p-8 relative flex flex-col h-full border-t-4 border-t-maritime-gold shadow-sm">
+                        <div class="mb-6 h-24 w-24 rounded-full overflow-hidden border-2 border-stone-gray">
+                            <img class="w-full h-full object-cover" data-alt="Professional portrait of a successful female engineer in a modern corporate setting. She is smiling confidently, wearing business-casual attire against a soft-focus background of a high-tech office with cool blue and white tones. The lighting is crisp and professional, emphasizing a sense of career achievement and leadership in the tech industry."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiSVdg6T5puNFYxDEZMP2TWnV-hD-Up3dsPqaseeDbWPZ39Ujs3Aey0xJIveKPUcwtkwcC6dVX57ik8szebwDr-Uziw-tynysxF2SSp1khZHA-y4zy7kGNU_mMPowbI-rNmO-uDJjcVFLQYJUB0bnRxPHa6fWNtrtM_Za4r_kKYqtz8J8v2QFY6feINRG-RC-Oa2b8KGiFgHPGCkRvdovdFPKa5owy8oLBdI0Dk0OaIdL0wkoz5xpJc8yizOK9fi-xJmgV8Gm0JQzD"
+                            />
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Sarah Chen</h3>
+                        <p class="font-label-md text-label-md text-secondary mb-4">Class of 2018 | Senior AI Researcher at Intel</p>
+                        <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">
+                            "The rigorous curriculum at GM University gave me the fundamental edge I needed. The hands-on IoT labs were critical in helping me understand how AI bridges the gap between digital data and physical hardware."
+                        </p>
+                        <div class="flex items-center gap-2 text-maritime-gold">
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">stars</span>
+                            <span class="font-label-md text-label-md uppercase tracking-tight">Technical Excellence Award</span>
+                        </div>
+                    </div>
+                    <!-- Alumni 2 -->
+                    <div class="spotlight-card bg-white border border-stone-gray p-8 relative flex flex-col h-full border-t-4 border-t-maritime-gold shadow-sm">
+                        <div class="mb-6 h-24 w-24 rounded-full overflow-hidden border-2 border-stone-gray">
+                            <img class="w-full h-full object-cover" data-alt="Professional headshot of a male software architect with a friendly and intelligent expression. He is positioned in a minimalist setting with clean lines and natural light. The color palette is sophisticated, focusing on neutral tones and a hint of deep maroon to maintain institutional branding. The overall mood is authoritative yet approachable."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_-0WNj-J7yToT2siOqWMvrh9obehXUZPjf33r9LM4NLSOrBft8tZ5buGj2YXTVKCj8RslbbRO5dL7ZiUAdvZ70TUUQgN3d9zf_9_Q0w82YRES7cC4GFpdwfyL7GYLBxUeTPvy_lDF372wiXssIjkzcqFJa3n1G01QweJ0ibh_AuBFGk1yVYxjGCp7Gj8nH3fC80FsvIEcIyT5kFA7aYzaL3DIiJPqQaraozHdAXUwjYHm9dsFS2Y2fgnOL27k9z40eZbCI8IWKyKE"
+                            />
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Marcus Thorne</h3>
+                        <p class="font-label-md text-label-md text-secondary mb-4">Class of 2020 | Cloud Architect at Amazon</p>
+                        <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">
+                            "Innovation isn't just about code; it's about solving real-world problems. The focus on interdisciplinary projects in the IoT department prepared me to manage large-scale systems for global clients."
+                        </p>
+                        <div class="flex items-center gap-2 text-maritime-gold">
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            <span class="font-label-md text-label-md uppercase tracking-tight">AWS Certified Expert</span>
+                        </div>
+                    </div>
+                    <!-- Alumni 3 -->
+                    <div class="spotlight-card bg-white border border-stone-gray p-8 relative flex flex-col h-full border-t-4 border-t-maritime-gold shadow-sm">
+                        <div class="mb-6 h-24 w-24 rounded-full overflow-hidden border-2 border-stone-gray">
+                            <img class="w-full h-full object-cover" data-alt="A portrait of a young professional woman in a tech-focused environment, exuding confidence and expertise. She is framed against a background of modern workstation setups with multiple monitors showing data visualizations. The lighting is bright and even, highlighting a clean, intellectual, and professional aesthetic consistent with a premier academic legacy."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzo-CREeMs7J8-9Z8tqPTu038M89Yiydl5ov8mavWPTw3sfcTT8m1hO29PbvgJaGD424cff8bw4y-tD0uZBOnUKEdDEe30NyVq5LBJ9EjkfxfIkpPc8K357pSl8lRFLt3dEkxWe8_QOVrKynaMEUj8sO-d-ezrTSD-CLUwYPsv-ZedlwR3hOe-0R_lw_fjzxH1oeoXzLz8cwN-qNl4CIyHbBt1kClbPviLV0Bp0ecQQMLpd55MWQ-AKDUIEODIhh7len7RL_agJmlw"
+                            />
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Ayesha Khan</h3>
+                        <p class="font-label-md text-label-md text-secondary mb-4">Class of 2019 | Data Scientist at Google</p>
+                        <p class="font-body-md text-body-md text-on-surface-variant italic mb-6 flex-grow">
+                            "The mentorship from the HOD and the research opportunities in the AI lab were life-changing. I entered the industry not just with a degree, but with a portfolio of peer-reviewed research."
+                        </p>
+                        <div class="flex items-center gap-2 text-maritime-gold">
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+                            <span class="font-label-md text-label-md uppercase tracking-tight">Google Research Fellow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Career Destinations -->
+        <section class="py-stack-lg bg-surface-container-low border-y border-stone-gray">
+            <div class="max-w-container-max mx-auto px-gutter text-center">
+                <h2 class="font-headline-sm text-headline-sm text-primary mb-stack-md">Where Our Graduates Lead</h2>
+                <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-60">
+                    <!-- Simulating Logos with typography and icons -->
+                    <div class="flex flex-col items-center group cursor-default hover:opacity-100 transition-opacity">
+                        <span class="material-symbols-outlined text-4xl mb-2 text-primary">cloud</span>
+                        <span class="font-headline-sm text-headline-sm text-primary tracking-tighter">Google</span>
+                    </div>
+                    <div class="flex flex-col items-center group cursor-default hover:opacity-100 transition-opacity">
+                        <span class="material-symbols-outlined text-4xl mb-2 text-primary">shopping_cart</span>
+                        <span class="font-headline-sm text-headline-sm text-primary tracking-tighter">Amazon</span>
+                    </div>
+                    <div class="flex flex-col items-center group cursor-default hover:opacity-100 transition-opacity">
+                        <span class="material-symbols-outlined text-4xl mb-2 text-primary">memory</span>
+                        <span class="font-headline-sm text-headline-sm text-primary tracking-tighter">Intel</span>
+                    </div>
+                    <div class="flex flex-col items-center group cursor-default hover:opacity-100 transition-opacity">
+                        <span class="material-symbols-outlined text-4xl mb-2 text-primary">computer</span>
+                        <span class="font-headline-sm text-headline-sm text-primary tracking-tighter">Microsoft</span>
+                    </div>
+                    <div class="flex flex-col items-center group cursor-default hover:opacity-100 transition-opacity">
+                        <span class="material-symbols-outlined text-4xl mb-2 text-primary">electric_car</span>
+                        <span class="font-headline-sm text-headline-sm text-primary tracking-tighter">Tesla</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Stay Connected CTA -->
+        <section class="py-stack-lg bg-white overflow-hidden">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="bg-primary rounded-xl overflow-hidden flex flex-col md:flex-row shadow-xl">
+                    <div class="md:w-1/2 p-12 lg:p-16 flex flex-col justify-center">
+                        <h2 class="font-display-lg text-white mb-6">Stay Connected</h2>
+                        <p class="font-body-lg text-white/80 mb-8 leading-relaxed">
+                            Your journey with GM University doesn't end at graduation. Join our official Alumni Association to network with fellow professionals, access exclusive job boards, and mentor the next generation of IoT pioneers.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 text-white">
+                                <span class="material-symbols-outlined text-maritime-gold">groups</span>
+                                <span class="font-body-md text-body-md">Join 5,000+ Active Members Worldwide</span>
+                            </div>
+                            <div class="flex items-center gap-4 text-white">
+                                <span class="material-symbols-outlined text-maritime-gold">school</span>
+                                <span class="font-body-md text-body-md">Exclusive Graduate Mentorship Programs</span>
+                            </div>
+                        </div>
+                        <div class="mt-10">
+                            <button class="bg-maritime-gold text-ink-black px-10 py-4 rounded font-label-md text-label-md hover:bg-[#d4af37] transition-all inline-flex items-center gap-2 group">
+                                Join the Association
+                                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 relative min-h-[300px]">
+                        <img class="absolute inset-0 w-full h-full object-cover" data-alt="A diverse group of professional university alumni gathered for a networking event in a bright, contemporary lounge. They are engaged in animated conversation, holding coffee and tablets, with large windows in the background showing a vibrant city skyline. The lighting is warm and inviting, emphasizing community, professionalism, and the ongoing legacy of the institution."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx75QJn-CHGC_cAz5vQGRDRb0P1Vkav2PitmWQLrBYwMfHdYu6mmpyPlEy_Y7Ha_rOw7QCd-f_ikHaNZ0eTUMeK4bwtcu4LeGuZ90MHnqCNUPSuoXAmzd-Fse74_I-mIURMG55GQApTT8aYJ28Ky5OEy3L65IElJlISppbctUAu4ks3qZhPqgED_T_d6HtPci1Q6-1AOrpPQszShEHROsf-2w0sMjB74CgjuCXFqTvzPIC5rfDNW9Aq4KnX_Hy8rv8HCUD8lDO1jzw"
+                        />
+                        <div class="absolute inset-0 bg-maritime-gold/10 mix-blend-multiply"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-ink-black dark:bg-black w-full border-t-4 border-maritime-gold">
+        <div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto px-gutter py-stack-md gap-8">
+            <div class="flex flex-col items-center md:items-start">
+                <div class="font-headline-sm text-headline-sm text-maritime-gold mb-2">GM University</div>
+                <p class="font-body-md text-body-md text-stone-gray dark:text-surface-variant max-w-xs text-center md:text-left">
+                    Empowering the next generation of technology leaders through IoT and AI.
+                </p>
+            </div>
+            <div class="flex gap-8">
+                <a class="font-label-md text-label-md text-stone-gray hover:text-white transition-colors" href="#">Privacy Policy</a>
+                <a class="font-label-md text-label-md text-stone-gray hover:text-white transition-colors" href="#">Contact Us</a>
+                <a class="font-label-md text-label-md text-stone-gray hover:text-white transition-colors" href="#">Campus Map</a>
+                <a class="font-label-md text-label-md text-stone-gray hover:text-white transition-colors" href="#">Directory</a>
+            </div>
+            <div class="font-body-md text-body-md text-stone-gray dark:text-surface-variant text-center md:text-right">
+                © 2024 GM University Department of IoT &amp; AI. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple scroll interaction for the nav bar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+
+</html>

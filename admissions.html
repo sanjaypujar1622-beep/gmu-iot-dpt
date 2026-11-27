@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Admissions &amp; Programs | GM University</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@600;700&amp;family=Poppins:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=literata:wght@100..900&amp;family=poppins:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .bento-card-hover {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .bento-card-hover:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "on-primary-container": "#da8481",
+                        "on-surface": "#191c1d",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#534342",
+                        "error": "#ba1a1a",
+                        "primary": "#3f0a0c",
+                        "primary-container": "#5b1f1f",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "tertiary": "#00231d",
+                        "on-primary-fixed-variant": "#743231",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#d9c1bf",
+                        "inverse-primary": "#ffb3b0",
+                        "on-primary-fixed": "#3c070a",
+                        "surface": "#f8f9fa",
+                        "deep-maroon": "#5B1F1F",
+                        "secondary-fixed": "#ffdf96",
+                        "outline": "#867271",
+                        "secondary-fixed-dim": "#eac25b",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad8",
+                        "surface-container": "#edeeef",
+                        "on-secondary-container": "#755900",
+                        "on-tertiary-fixed": "#00201b",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed": "#251a00",
+                        "tertiary-fixed": "#baede1",
+                        "surface-tint": "#914947",
+                        "stone-gray": "#E9ECEF",
+                        "ink-black": "#1A1A1A",
+                        "inverse-surface": "#2e3132",
+                        "tertiary-fixed-dim": "#9ed1c5",
+                        "secondary": "#765a00",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-container": "#003a32",
+                        "on-secondary-fixed-variant": "#5a4400",
+                        "background": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-fixed-variant": "#1d4f46",
+                        "on-tertiary": "#ffffff",
+                        "paper-white": "#FFFFFF",
+                        "secondary-container": "#fcd269",
+                        "maritime-gold": "#ECC35C",
+                        "on-tertiary-container": "#73a49a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-lg": "64px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["poppins"],
+                        "caption": ["poppins"],
+                        "display-lg": ["literata"],
+                        "headline-sm": ["literata"],
+                        "headline-md": ["literata"],
+                        "label-md": ["poppins"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "caption": ["12px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "400"
+                        }],
+                        "display-lg": ["48px", {
+                            "lineHeight": "1.1",
+                            "letterSpacing": "-0.02em",
+                            "fontWeight": "700"
+                        }],
+                        "headline-sm": ["24px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "600"
+                        }],
+                        "headline-md": ["32px", {
+                            "lineHeight": "1.3",
+                            "fontWeight": "600"
+                        }],
+                        "label-md": ["14px", {
+                            "lineHeight": "1.2",
+                            "letterSpacing": "0.05em",
+                            "fontWeight": "600"
+                        }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <header class="fixed top-0 w-full z-50 bg-primary dark:bg-deep-maroon border-b-4 border-maritime-gold shadow-md h-20">
+        <nav class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-full">
+            <div class="font-headline-md text-headline-md font-bold text-white tracking-tight">GM University</div>
+            <div class="hidden md:flex gap-gutter items-center">
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="index.html">Programs</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="faculty.html">Faculty</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="research.html">Research</a>
+                <a class="font-label-md text-label-md text-maritime-gold border-b-2 border-maritime-gold pb-1" href="admissions.html">Admissions</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="campus.html">Campus</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="alumni.html">Alumni</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a class="bg-maritime-gold text-ink-black px-6 py-2 font-label-md text-label-md rounded active:scale-95 transition-transform inline-block text-center" href="applynow.html">Apply Now</a>
+                <button class="md:hidden text-white" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+            </div>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-stack-lg bg-deep-maroon text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-maritime-gold via-transparent to-transparent"></div>
+        <div class="max-w-container-max mx-auto px-gutter relative z-10">
+            <div class="grid md:grid-cols-2 gap-stack-md items-center">
+                <div>
+                    <h1 class="font-display-lg text-display-lg mb-stack-sm">Nurturing Maritime Excellence</h1>
+                    <p class="font-body-lg text-body-lg text-stone-gray mb-stack-md max-w-lg">Join a legacy of intellectual rigor and practical mastery. Discover our world-class programs designed for the leaders of tomorrow's maritime economy.</p>
+                    <div class="flex gap-4">
+                        <a class="bg-maritime-gold text-ink-black px-8 py-4 font-label-md text-label-md rounded-lg shadow-lg hover:brightness-110 transition-all" href="admissions.html#programs">Explore Programs</a>
+                        <a class="border border-white/30 hover:bg-white/10 px-8 py-4 font-label-md text-label-md rounded-lg transition-all" href="admissions.html#criteria">Entry Requirements</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="relative p-4 border border-maritime-gold/20 rounded-xl bg-white/5 backdrop-blur-sm">
+                        <div class="aspect-[4/3] bg-stone-gray overflow-hidden rounded-lg">
+                            <img class="w-full h-full object-cover" data-alt="A grand university library with towering bookshelves and mahogany tables, bathed in soft morning light filtering through high arched windows. The atmosphere is quiet and studious, emphasizing academic tradition and intellectual prestige. The color palette features rich browns and warm gold accents against cool marble floors."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaZh3mcOy4bhT8pMVpDrYe3ztHlShHv8lDLMsTyUKuwSPKL-SDGGkILZNfHaP-h4onfL1XJmKmYCpjtcKyLqflIGTu9I4NgNmYozCoFIHzksM4PK423Puu7QwEmPQd2jMDF77Usp8liiTvVvi2FfjMAx9gFsw5Q3QrhU-2ieFX1rNy5TF-O8oSnYfkvX6uru4FLvCtryBqd3uzjWpzQh6yKeF62sHmU10PV6RWEgV5gbizVlrwQbhs3EgZOtgAZhaaQ4tMcIS1NRaa"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Programs Bento Grid -->
+    <section class="py-stack-lg bg-surface" id="programs">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="mb-stack-md flex flex-col md:flex-row md:items-end justify-between border-b-2 border-maritime-gold pb-4">
+                <div>
+                    <span class="text-secondary font-label-md text-label-md uppercase tracking-widest">Departmental Offerings</span>
+                    <h2 class="font-headline-md text-headline-md text-primary mt-2">Academic Programs</h2>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <nav class="flex gap-4">
+                        <button class="text-primary font-label-md text-label-md border-b-2 border-primary">All Levels</button>
+                        <button class="text-outline hover:text-primary transition-colors font-label-md text-label-md">Undergraduate</button>
+                        <button class="text-outline hover:text-primary transition-colors font-label-md text-label-md">Postgraduate</button>
+                    </nav>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Program 1: Large Featured -->
+                <div class="md:col-span-8 bg-paper-white border border-stone-gray rounded-lg p-stack-md flex flex-col md:flex-row gap-gutter bento-card-hover shadow-sm border-t-4 border-t-maritime-gold">
+                    <div class="md:w-1/2">
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-caption font-label-md">Undergraduate</span>
+                        <h3 class="font-headline-sm text-headline-sm mt-4 text-primary">B.Sc. in Maritime Logistics</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mt-4">A comprehensive 4-year program focusing on global supply chain management, port operations, and sustainable maritime trade strategies.</p>
+                        <ul class="mt-6 space-y-2">
+                            <li class="flex items-center gap-2 text-body-md"><span class="material-symbols-outlined text-maritime-gold" data-icon="check_circle">check_circle</span> Industry Internships</li>
+                            <li class="flex items-center gap-2 text-body-md"><span class="material-symbols-outlined text-maritime-gold" data-icon="check_circle">check_circle</span> Global Certifications</li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 aspect-video md:aspect-auto rounded-lg overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="A professional business setting where diverse maritime experts are discussing logistics charts in a high-tech control room overlooking a modern container terminal. The lighting is crisp and blue-toned, symbolizing precision and technology. The environment reflects high-stakes global trade and corporate excellence."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUJ49m1PXICyR8qEWQPX_tDDw6amVWG04nz2ewvHeoWYXGrcA9S_GodGoX_UTMICmKoTR0eDolQst8-nPCdW7NdUF4G71bW-4D0mkCBfe9AuefMfLVMldyzFnlPqEiqRhNV89eryP9JmSLJA_g7MZ4q_2cr1KfKnQWY8vzGosEp5AzNj8JSZeTjX1WkfWkmRi0TAVQdl0zaPcMSZ-KxrIjYpBqGspFwmOB-wDYcByCHIjLgym_uBYA5X5yXQfdG7va3p0gDKZvRJ9l"
+                        />
+                    </div>
+                </div>
+                <!-- Program 2: Square -->
+                <div class="md:col-span-4 bg-paper-white border border-stone-gray rounded-lg p-stack-md bento-card-hover shadow-sm border-t-4 border-t-maritime-gold">
+                    <span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-caption font-label-md">Postgraduate</span>
+                    <h3 class="font-headline-sm text-headline-sm mt-4 text-primary">M.Sc. Ocean Policy</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mt-4">Advance your career in maritime law and international environmental regulations.</p>
+                    <button class="mt-8 flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+                        Details <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+                </div>
+                <!-- Program 3: Square -->
+                <div class="md:col-span-4 bg-paper-white border border-stone-gray rounded-lg p-stack-md bento-card-hover shadow-sm border-t-4 border-t-maritime-gold">
+                    <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-caption font-label-md">Undergraduate</span>
+                    <h3 class="font-headline-sm text-headline-sm mt-4 text-primary">B.Tech Naval Arch</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mt-4">The science of vessel design, structural integrity, and hydrodynamics.</p>
+                    <button class="mt-8 flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+                        Details <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+                </div>
+                <!-- Program 4: Wide -->
+                <div class="md:col-span-8 bg-paper-white border border-stone-gray rounded-lg p-stack-md flex flex-col md:flex-row items-center gap-gutter bento-card-hover shadow-sm border-t-4 border-t-maritime-gold">
+                    <div class="md:w-1/3 aspect-square rounded-full bg-stone-gray overflow-hidden border-4 border-maritime-gold/20">
+                        <img class="w-full h-full object-cover" data-alt="A portrait of a senior professor in academic regalia standing against a blurred background of a traditional university campus. The lighting is natural and flattering, evoking wisdom and authority. The colors are muted, focusing on the textures of the academic gown and the prestigious university setting."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-7OotJ_1R35uQrcHATSEejvQzZ4IcK8lqA-fqo4frLnChijwF17tMHD2PaSu2cDbIHvKuu43C-fPdDYIqy_BiApQIDMby04G7fVC-0m2us4_RMa4txe8rG2Epqknmq-45jnejo0Y7nK6UFLezBPoK1f-CCTMOuzgJG5DTE5bzhIrO66Y503TlVE_DdJ_6hwzNpdHZS-hONjFQH2-rsOAI3wHiRsP3omJp4aj5PXv43TB_d51TVTDuVc5dB8uPY6LU2RRFDXOHkJTO"
+                        />
+                    </div>
+                    <div class="md:w-2/3">
+                        <h3 class="font-headline-sm text-headline-sm text-primary">PhD in Maritime Studies</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mt-2">Join our research labs to solve the most pressing challenges in maritime sustainability and autonomous shipping technology.</p>
+                        <div class="mt-4 flex gap-4">
+                            <span class="text-caption font-label-md flex items-center gap-1"><span class="material-symbols-outlined text-maritime-gold text-sm" data-icon="verified">verified</span> Fully Funded</span>
+                            <span class="text-caption font-label-md flex items-center gap-1"><span class="material-symbols-outlined text-maritime-gold text-sm" data-icon="schedule">schedule</span> 3-5 Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Admission Criteria & Scholarship -->
+    <section class="py-stack-lg bg-surface-container" id="criteria">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="grid md:grid-cols-2 gap-stack-lg items-center">
+                <div>
+                    <h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Admissions Criteria</h2>
+                    <div class="space-y-stack-sm">
+                        <div class="p-6 bg-paper-white border border-stone-gray rounded-lg">
+                            <h4 class="font-bold text-primary flex items-center gap-2">
+                                <span class="material-symbols-outlined text-maritime-gold" data-icon="school">school</span> Academic Excellence
+                            </h4>
+                            <p class="text-body-md mt-2">Minimum 3.5 GPA (or equivalent) in relevant STEM subjects for undergraduate entry.</p>
+                        </div>
+                        <div class="p-6 bg-paper-white border border-stone-gray rounded-lg">
+                            <h4 class="font-bold text-primary flex items-center gap-2">
+                                <span class="material-symbols-outlined text-maritime-gold" data-icon="language">language</span> Language Proficiency
+                            </h4>
+                            <p class="text-body-md mt-2">IELTS 7.0 or TOEFL 100 for non-native speakers to ensure classroom integration.</p>
+                        </div>
+                        <div class="p-6 bg-paper-white border border-stone-gray rounded-lg">
+                            <h4 class="font-bold text-primary flex items-center gap-2">
+                                <span class="material-symbols-outlined text-maritime-gold" data-icon="description">description</span> Supporting Documents
+                            </h4>
+                            <p class="text-body-md mt-2">Three letters of recommendation, a personal statement, and valid identification.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-maritime-gold z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-maritime-gold z-0"></div>
+                    <img alt="Scholarship Opportunities" class="relative z-10 w-full rounded shadow-xl group-hover:scale-[1.02] transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLsjdCYWlRFNWcScFdBlcgVRtcv6RQLlSGoEK1yUIVs3JeU2I6mdqW5qptjBWRSiTc97ReF5sC0l1qBbPWo3YPfKVi_OcDd6eXOYbu7fOyrlPNTByt0eLM7aiVm3y9w6obuYGmz6x34iqQrXCWVPD9ntPODszJ-iIYAYEN1SLEe4z-ApYjHmfmaBwyRy1X7JNObUWVgIj3WjXIdwlkN8hTDndLmNq6UcTfCZsCjui4QkETf6-YncSIhXqGyb"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-gutter z-20 pointer-events-none">
+                        <div class="text-white">
+                            <p class="font-headline-sm text-headline-sm">Merit-Based Scholarships</p>
+                            <p class="text-caption opacity-90">Up to 100% tuition coverage for top-tier candidates.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Inquiry Form -->
+    <section class="py-stack-lg bg-paper-white">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <div class="bg-primary p-gutter md:p-stack-md rounded-xl text-white grid md:grid-cols-2 gap-stack-md shadow-2xl relative overflow-hidden">
+                <div class="absolute right-0 top-0 w-64 h-64 bg-maritime-gold/10 rounded-full -mr-32 -mt-32"></div>
+                <div class="relative z-10">
+                    <h2 class="font-display-lg text-headline-md mb-stack-sm">Ready to embark on your journey?</h2>
+                    <p class="font-body-lg text-body-lg text-stone-gray/80 mb-stack-md">Fill out the form below and an admissions officer from the maritime department will contact you within 48 hours.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-maritime-gold" data-icon="mail">mail</span>
+                            <span>admissions@gmu.edu.ac</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-maritime-gold" data-icon="call">call</span>
+                            <span>+1 (555) 890-2100</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative z-10 bg-white p-6 md:p-8 rounded-lg text-on-surface shadow-lg">
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-caption font-bold mb-1">First Name</label>
+                                <input class="w-full border-stone-gray rounded p-2 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none transition-all" placeholder="John" type="text" />
+                            </div>
+                            <div>
+                                <label class="block text-caption font-bold mb-1">Last Name</label>
+                                <input class="w-full border-stone-gray rounded p-2 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none transition-all" placeholder="Doe" type="text" />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-caption font-bold mb-1">Email Address</label>
+                            <input class="w-full border-stone-gray rounded p-2 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none transition-all" placeholder="john@example.com" type="email" />
+                        </div>
+                        <div>
+                            <label class="block text-caption font-bold mb-1">Program of Interest</label>
+                            <select class="w-full border-stone-gray rounded p-2 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none transition-all">
+<option>Select a Program</option>
+<option>B.Sc. Maritime Logistics</option>
+<option>B.Tech Naval Architecture</option>
+<option>M.Sc. Ocean Policy</option>
+<option>PhD in Maritime Studies</option>
+</select>
+                        </div>
+                        <div>
+                            <label class="block text-caption font-bold mb-1">Message (Optional)</label>
+                            <textarea class="w-full border-stone-gray rounded p-2 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none transition-all" placeholder="How can we help you?" rows="3"></textarea>
+                        </div>
+                        <button class="w-full bg-deep-maroon text-white py-3 rounded-lg font-bold hover:brightness-125 transition-all shadow-md" type="submit">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-ink-black dark:bg-on-background w-full py-stack-lg border-t-2 border-maritime-gold">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div>
+                <div class="font-headline-sm text-headline-sm text-maritime-gold mb-4">GM University</div>
+                <p class="text-stone-gray font-body-md text-body-md">Leading the future of maritime education through research, innovation, and global collaboration.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <h5 class="text-white font-bold mb-4 uppercase tracking-widest text-caption">Explore</h5>
+                    <ul class="space-y-2">
+                        <li><a class="text-stone-gray hover:text-white hover:underline decoration-maritime-gold font-body-md text-body-md" href="#">Contact Us</a></li>
+                        <li><a class="text-stone-gray hover:text-white hover:underline decoration-maritime-gold font-body-md text-body-md" href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4 uppercase tracking-widest text-caption">Utility</h5>
+                    <ul class="space-y-2">
+                        <li><a class="text-stone-gray hover:text-white hover:underline decoration-maritime-gold font-body-md text-body-md" href="#">Campus Map</a></li>
+                        <li><a class="text-stone-gray hover:text-white hover:underline decoration-maritime-gold font-body-md text-body-md" href="#">Directory</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex flex-col items-start md:items-end">
+                <div class="flex gap-4 mb-6">
+                    <a class="text-maritime-gold hover:scale-110 transition-transform" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+                    <a class="text-maritime-gold hover:scale-110 transition-transform" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+                </div>
+                <p class="text-stone-gray text-caption font-caption text-left md:text-right">© 2024 GM University. All Rights Reserved. Institutional Accreditation.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div class="fixed inset-0 bg-primary z-[60] flex flex-col items-center justify-center gap-8 text-white opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="mobile-menu">
+        <button class="absolute top-8 right-8" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined text-4xl" data-icon="close">close</span>
+</button>
+        <a class="text-2xl font-bold" href="#">Programs</a>
+        <a class="text-2xl font-bold" href="#">Faculty</a>
+        <a class="text-2xl font-bold" href="#">Research</a>
+        <a class="text-2xl font-bold text-maritime-gold" href="#">Admissions</a>
+        <a class="text-2xl font-bold" href="#">Campus</a>
+        <button class="bg-maritime-gold text-ink-black px-10 py-4 font-bold rounded-full">Apply Now</button>
+    </div>
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('opacity-0')) {
+                menu.classList.remove('opacity-0', 'pointer-events-none');
+                menu.classList.add('opacity-100');
+            } else {
+                menu.classList.add('opacity-0', 'pointer-events-none');
+                menu.classList.remove('opacity-100');
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Campus | GM University IoT & AI</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3f0a0c",
+                        background: "#f8f9fa",
+                        surface: "#ffffff",
+                        onPrimary: "#ffffff",
+                        onSurface: "#191c1d",
+                        maritimeGold: "#ECC35C",
+                        deepMaroon: "#5B1F1F",
+                        stoneGray: "#E9ECEF"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-onSurface font-body-md overflow-x-hidden">
+    <header class="fixed top-0 w-full z-50 bg-primary text-white shadow-md border-b-4 border-maritimeGold">
+        <div class="max-w-container-max mx-auto px-gutter flex items-center justify-between h-20">
+            <div>
+                <div class="font-headline-sm text-headline-sm font-bold">GM University</div>
+                <div class="font-label-md text-label-md text-maritimeGold uppercase tracking-widest">Department of IoT and AI</div>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="index.html">Home</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="faculty.html">Faculty &amp; HOD</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="labs.html">Labs</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="research.html">Research</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="admissions.html">Admissions</a>
+                <a class="font-label-md text-label-md text-maritimeGold border-b-2 border-maritimeGold pb-1" href="campus.html">Campus</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritimeGold" href="alumni.html">Alumni</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a class="bg-maritimeGold text-ink-black px-6 py-2 rounded-lg font-label-md text-label-md hover:bg-opacity-90 transition-all" href="applynow.html">Apply Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        <section class="bg-primary text-white py-28">
+            <div class="max-w-container-max mx-auto px-gutter text-center">
+                <p class="font-label-md text-label-md uppercase tracking-widest text-maritimeGold mb-4">Campus Experience</p>
+                <h1 class="font-display-lg text-display-lg mb-4">Discover Our Campus</h1>
+                <p class="font-body-lg text-body-lg max-w-3xl mx-auto text-white/90">
+                    Explore the modern laboratories, collaborative learning spaces, and vibrant student life that make GM University’s IoT &amp; AI department a leading destination for maritime technology education.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-container-max mx-auto px-gutter py-16 grid gap-12 lg:grid-cols-3">
+            <article class="rounded-3xl bg-surface p-8 shadow-lg border border-stoneGray">
+                <h2 class="font-headline-md text-headline-md text-primary mb-4">State-of-the-Art Labs</h2>
+                <p class="text-body-md text-onSurface leading-relaxed">Our campus houses IoT labs, AI studios, robotics bays, and secure networking spaces built for research, prototyping, and real-world experimentation.</p>
+            </article>
+            <article class="rounded-3xl bg-surface p-8 shadow-lg border border-stoneGray">
+                <h2 class="font-headline-md text-headline-md text-primary mb-4">Student Life</h2>
+                <p class="text-body-md text-onSurface leading-relaxed">From hackathons to mentorship circles, our campus culture supports innovation, collaboration, and career-ready learning across every cohort.</p>
+            </article>
+            <article class="rounded-3xl bg-surface p-8 shadow-lg border border-stoneGray">
+                <h2 class="font-headline-md text-headline-md text-primary mb-4">Campus Facilities</h2>
+                <p class="text-body-md text-onSurface leading-relaxed">Enjoy library access, high-speed connectivity, modern lecture halls, sports courts, and dedicated spaces for interdisciplinary IoT and AI projects.</p>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>

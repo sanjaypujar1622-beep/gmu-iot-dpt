@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>IoT with AI Faculty Directory | GM University</title>
+    <!-- Google Fonts: Literata (Serif) and Poppins (Sans-serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+    <!-- Material Symbols Outlined -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "on-primary-container": "#da8481",
+                        "on-surface": "#191c1d",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#534342",
+                        "error": "#ba1a1a",
+                        "primary": "#3f0a0c",
+                        "primary-container": "#5b1f1f",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "tertiary": "#00231d",
+                        "on-primary-fixed-variant": "#743231",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#d9c1bf",
+                        "inverse-primary": "#ffb3b0",
+                        "on-primary-fixed": "#3c070a",
+                        "surface": "#f8f9fa",
+                        "deep-maroon": "#5B1F1F",
+                        "secondary-fixed": "#ffdf96",
+                        "outline": "#867271",
+                        "secondary-fixed-dim": "#eac25b",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad8",
+                        "surface-container": "#edeeef",
+                        "on-secondary-container": "#755900",
+                        "on-tertiary-fixed": "#00201b",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed": "#251a00",
+                        "tertiary-fixed": "#baede1",
+                        "surface-tint": "#914947",
+                        "stone-gray": "#E9ECEF",
+                        "ink-black": "#1A1A1A",
+                        "inverse-surface": "#2e3132",
+                        "tertiary-fixed-dim": "#9ed1c5",
+                        "secondary": "#765a00",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-container": "#003a32",
+                        "on-secondary-fixed-variant": "#5a4400",
+                        "background": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-fixed-variant": "#1d4f46",
+                        "on-tertiary": "#ffffff",
+                        "paper-white": "#FFFFFF",
+                        "secondary-container": "#fcd269",
+                        "maritime-gold": "#ECC35C",
+                        "on-tertiary-container": "#73a49a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-lg": "64px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["poppins"],
+                        "caption": ["poppins"],
+                        "display-lg-mobile": ["literata"],
+                        "display-lg": ["literata"],
+                        "body-lg": ["poppins"],
+                        "headline-sm": ["literata"],
+                        "headline-md": ["literata"],
+                        "label-md": ["poppins"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "caption": ["12px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "400"
+                        }],
+                        "display-lg-mobile": ["32px", {
+                            "lineHeight": "1.2",
+                            "fontWeight": "700"
+                        }],
+                        "display-lg": ["48px", {
+                            "lineHeight": "1.1",
+                            "letterSpacing": "-0.02em",
+                            "fontWeight": "700"
+                        }],
+                        "body-lg": ["18px", {
+                            "lineHeight": "1.6",
+                            "fontWeight": "400"
+                        }],
+                        "headline-sm": ["24px", {
+                            "lineHeight": "1.4",
+                            "fontWeight": "600"
+                        }],
+                        "headline-md": ["32px", {
+                            "lineHeight": "1.3",
+                            "fontWeight": "600"
+                        }],
+                        "label-md": ["14px", {
+                            "lineHeight": "1.2",
+                            "letterSpacing": "0.05em",
+                            "fontWeight": "600"
+                        }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .faculty-card:hover .faculty-image {
+            transform: scale(1.05);
+        }
+        
+        .faculty-image {
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+    <!-- TopNavBar Section -->
+    <header class="fixed top-0 w-full z-50 bg-primary dark:bg-deep-maroon border-b-4 border-maritime-gold shadow-md">
+        <div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20">
+            <div class="flex items-center gap-4">
+                <span class="font-headline-md text-headline-md font-bold text-white">GM University</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="index.html">Programs</a>
+                <a class="font-label-md text-label-md text-maritime-gold border-b-2 border-maritime-gold pb-1 transition-colors duration-200" href="faculty.html">Faculty</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="research.html">Research</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="admissions.html">Admissions</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="campus.html">Campus</a>
+                <a class="font-label-md text-label-md text-white opacity-90 hover:text-maritime-gold transition-colors duration-200" href="alumni.html">Alumni</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <a class="bg-maritime-gold text-ink-black font-label-md text-label-md px-6 py-2 rounded-lg hover:brightness-90 transition-all active:scale-95" href="applynow.html">Apply Now</a>
+            </div>
+        </div>
+    </header>
+    <!-- Main Content Canvas -->
+    <main class="pt-32 pb-stack-lg">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <!-- Page Header -->
+            <section class="mb-stack-md">
+                <nav class="flex items-center gap-2 mb-4 text-stone-gray font-caption text-caption">
+                    <span class="text-on-surface-variant">Home</span>
+                    <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+                    <span class="text-on-surface-variant">Departments</span>
+                    <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+                    <span class="text-primary font-bold">IoT with AI Directory</span>
+                </nav>
+                <h1 class="font-display-lg text-display-lg text-primary mb-2">Faculty of IoT with AI</h1>
+                <div class="w-16 h-1 bg-maritime-gold mb-8"></div>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                    Our specialized faculty members are pioneers in Artificial Intelligence, Internet of Things, and Integrated Embedded Systems. Explore our team's groundbreaking research in smart technologies and intelligent automation.
+                </p>
+            </section>
+            <!-- Directory Filters & Search -->
+            <div class="mb-stack-md flex flex-col md:flex-row gap-gutter items-end">
+                <div class="flex-grow w-full">
+                    <label class="block font-label-md text-label-md text-primary mb-2">Search Faculty</label>
+                    <div class="relative">
+                        <input class="w-full h-12 border border-stone-gray px-12 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none rounded-lg transition-all" placeholder="Search by role, research focus, or department..." type="text" />
+                        <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+                    </div>
+                </div>
+                <div class="w-full md:w-64">
+                    <label class="block font-label-md text-label-md text-primary mb-2">Research Focus</label>
+                    <select class="w-full h-12 border border-stone-gray px-4 focus:ring-2 focus:ring-maritime-gold focus:border-deep-maroon outline-none rounded-lg appearance-none bg-white">
+<option>All Specializations</option>
+<option>Machine Learning</option>
+<option>Smart Cities</option>
+<option>Edge Computing</option>
+<option>Embedded Systems</option>
+<option>Computer Vision</option>
+</select>
+                </div>
+            </div>
+            <!-- Faculty Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Faculty Card 1 -->
+                <article class="faculty-card bg-paper-white border border-stone-gray border-t-4 border-t-maritime-gold overflow-hidden flex flex-col transition-all hover:shadow-lg group shadow-md ring-2 focus:ring-maritime-gold">
+                    <div class="relative h-64 overflow-hidden bg-stone-gray">
+                        <img alt="GM University AI Team" class="faculty-image w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLu2BlqG1x_3QNTXB1-yO4PpkSKXuK5VY0bfRkOcabqHvvfOzDOgYAct7rJSVQIZQfM5ATjdDGaouxkiA3PQrtVW0ZHY7qYj8gZJbi1tgDw05ZUGfVYH5IqEuSGZkLzTvMDP782XUXVlF3rUWloAbR6OJYOYIJ2wU6SMFno6YaF6nMi6gKJL0oCGF7KEV9v-Lq0uQR0RDZ9uJfMYlaob0tGecpzSp6xfRLGJmBC0NFKPcMe6iFQNTg0ZaySv"
+                        />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-ink-black/80 to-transparent w-full">
+                            <span class="bg-maritime-gold text-ink-black px-3 py-1 font-label-md text-[12px] uppercase tracking-wider">Department Leadership</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h2 class="font-headline-sm text-headline-sm text-primary mb-1">Senior Department Faculty</h2>
+                        <p class="font-label-md text-label-md text-on-surface-variant mb-4">Core Leadership, AI &amp; Cognitive Systems</p>
+                        <div class="h-px bg-stone-gray w-full mb-4"></div>
+                        <h3 class="font-label-md text-label-md text-deep-maroon uppercase mb-2 tracking-widest">Research Interests</h3>
+                        <ul class="font-body-md text-body-md text-on-surface space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Reinforcement Learning for IoT</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Neural Network Optimization</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex gap-4">
+                            <button class="border border-deep-maroon text-deep-maroon px-4 py-2 font-label-md text-[12px] rounded uppercase hover:bg-deep-maroon hover:text-white transition-colors">View Profile</button>
+                            <button class="flex items-center justify-center w-10 h-10 border border-stone-gray rounded hover:bg-stone-gray transition-colors">
+<span class="material-symbols-outlined text-deep-maroon">mail</span>
+</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Faculty Card 2 -->
+                <article class="faculty-card bg-paper-white border border-stone-gray border-t-4 border-t-maritime-gold overflow-hidden flex flex-col transition-all hover:shadow-lg group">
+                    <div class="relative h-64 overflow-hidden bg-stone-gray">
+                        <img alt="Research Lab Team at GMU" class="faculty-image w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtUG8Uq8T-CN3eqdU9i2h3j0uhclT6H_M88KO71uDSEfpddtuP39vM2H4TQ0kZ-y-XQExjMvkoKSOYNhMDjq94HpEqQmOn03bSK1eoWR3Bl2BtICqQr__80_X4Yio0MPrbrJtyHJZ3jlEWRaXbEqU5O2o2NRS7bLahh85TBBlQnsRHKX1hE3-B25I1LbTOmeAaWfIwh-bIYfC8rOPdK0LZDWsHdU3ZzdrvtpMofAtO5dtlUQxEApx2Cfy6T"
+                        />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-ink-black/80 to-transparent w-full">
+                            <span class="bg-maritime-gold text-ink-black px-3 py-1 font-label-md text-[12px] uppercase tracking-wider">Lab Researchers</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h2 class="font-headline-sm text-headline-sm text-primary mb-1">Senior Research Professor</h2>
+                        <p class="font-label-md text-label-md text-on-surface-variant mb-4">Smart Cities Infrastructure Lab</p>
+                        <div class="h-px bg-stone-gray w-full mb-4"></div>
+                        <h3 class="font-label-md text-label-md text-deep-maroon uppercase mb-2 tracking-widest">Research Interests</h3>
+                        <ul class="font-body-md text-body-md text-on-surface space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>LPWAN for Urban Environments</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Intelligent Traffic Management</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex gap-4">
+                            <button class="border border-deep-maroon text-deep-maroon px-4 py-2 font-label-md text-[12px] rounded uppercase hover:bg-deep-maroon hover:text-white transition-colors">View Profile</button>
+                            <button class="flex items-center justify-center w-10 h-10 border border-stone-gray rounded hover:bg-stone-gray transition-colors">
+<span class="material-symbols-outlined text-deep-maroon">mail</span>
+</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Faculty Card 3 -->
+                <article class="faculty-card bg-paper-white border border-stone-gray border-t-4 border-t-maritime-gold overflow-hidden flex flex-col transition-all hover:shadow-lg group">
+                    <div class="relative h-64 overflow-hidden bg-stone-gray">
+                        <img alt="IoT Innovation Hub Group" class="faculty-image w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLuZ_KT3FnsTB8W6_EOMK_oSQCnn3uUvjVvH6bEcW6rxjq3OQEjDdtx9grC8SgX54irbj8bEbttdhi1MuSq7djcG5WeG8HpQNfHmv9jDKRK9m6JXvzqDEyi6Hkeu7sJp1U4UHRFzTOiVBFSnvFhkfgzYkf36OISXzbckij4tVJvRiq0mqURoLk8HU2mGttQPKy65LQkqEuQmt-030LTbP2mQHSwYPQ8WWdY8NSarB4MMpSQn8eCs2gIaWDEc"
+                        />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-ink-black/80 to-transparent w-full">
+                            <span class="bg-maritime-gold text-ink-black px-3 py-1 font-label-md text-[12px] uppercase tracking-wider">Associate Faculty</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h2 class="font-headline-sm text-headline-sm text-primary mb-1">Faculty Research Team</h2>
+                        <p class="font-label-md text-label-md text-on-surface-variant mb-4">Edge Computing &amp; Distributed AI</p>
+                        <div class="h-px bg-stone-gray w-full mb-4"></div>
+                        <h3 class="font-label-md text-label-md text-deep-maroon uppercase mb-2 tracking-widest">Research Interests</h3>
+                        <ul class="font-body-md text-body-md text-on-surface space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Federated Learning on Edge</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Real-time Video Analytics</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex gap-4">
+                            <button class="border border-deep-maroon text-deep-maroon px-4 py-2 font-label-md text-[12px] rounded uppercase hover:bg-deep-maroon hover:text-white transition-colors">View Profile</button>
+                            <button class="flex items-center justify-center w-10 h-10 border border-stone-gray rounded hover:bg-stone-gray transition-colors">
+<span class="material-symbols-outlined text-deep-maroon">mail</span>
+</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Faculty Card 4 -->
+                <article class="faculty-card bg-paper-white border border-stone-gray border-t-4 border-t-maritime-gold overflow-hidden flex flex-col transition-all hover:shadow-lg group">
+                    <div class="relative h-64 overflow-hidden bg-stone-gray">
+                        <img alt="Embedded Systems Group Photo" class="faculty-image w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLu2BlqG1x_3QNTXB1-yO4PpkSKXuK5VY0bfRkOcabqHvvfOzDOgYAct7rJSVQIZQfM5ATjdDGaouxkiA3PQrtVW0ZHY7qYj8gZJbi1tgDw05ZUGfVYH5IqEuSGZkLzTvMDP782XUXVlF3rUWloAbR6OJYOYIJ2wU6SMFno6YaF6nMi6gKJL0oCGF7KEV9v-Lq0uQR0RDZ9uJfMYlaob0tGecpzSp6xfRLGJmBC0NFKPcMe6iFQNTg0ZaySv"
+                        />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-ink-black/80 to-transparent w-full">
+                            <span class="bg-maritime-gold text-ink-black px-3 py-1 font-label-md text-[12px] uppercase tracking-wider">Assistant Professor</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h2 class="font-headline-sm text-headline-sm text-primary mb-1">Department Faculty</h2>
+                        <p class="font-label-md text-label-md text-on-surface-variant mb-4">Embedded Systems &amp; Hardware Security</p>
+                        <div class="h-px bg-stone-gray w-full mb-4"></div>
+                        <h3 class="font-label-md text-label-md text-deep-maroon uppercase mb-2 tracking-widest">Research Interests</h3>
+                        <ul class="font-body-md text-body-md text-on-surface space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Secure Firmware Architecture</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Ultra-low Power Design</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex gap-4">
+                            <button class="border border-deep-maroon text-deep-maroon px-4 py-2 font-label-md text-[12px] rounded uppercase hover:bg-deep-maroon hover:text-white transition-colors">View Profile</button>
+                            <button class="flex items-center justify-center w-10 h-10 border border-stone-gray rounded hover:bg-stone-gray transition-colors">
+<span class="material-symbols-outlined text-deep-maroon">mail</span>
+</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Faculty Card 5 -->
+                <article class="faculty-card bg-paper-white border border-stone-gray border-t-4 border-t-maritime-gold overflow-hidden flex flex-col transition-all hover:shadow-lg group">
+                    <div class="relative h-64 overflow-hidden bg-stone-gray">
+                        <img alt="Robotics Research Team" class="faculty-image w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtUG8Uq8T-CN3eqdU9i2h3j0uhclT6H_M88KO71uDSEfpddtuP39vM2H4TQ0kZ-y-XQExjMvkoKSOYNhMDjq94HpEqQmOn03bSK1eoWR3Bl2BtICqQr__80_X4Yio0MPrbrJtyHJZ3jlEWRaXbEqU5O2o2NRS7bLahh85TBBlQnsRHKX1hE3-B25I1LbTOmeAaWfIwh-bIYfC8rOPdK0LZDWsHdU3ZzdrvtpMofAtO5dtlUQxEApx2Cfy6T"
+                        />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-ink-black/80 to-transparent w-full">
+                            <span class="bg-maritime-gold text-ink-black px-3 py-1 font-label-md text-[12px] uppercase tracking-wider">Research Fellow</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h2 class="font-headline-sm text-headline-sm text-primary mb-1">Associate Researcher</h2>
+                        <p class="font-label-md text-label-md text-on-surface-variant mb-4">Computer Vision &amp; Robotics</p>
+                        <div class="h-px bg-stone-gray w-full mb-4"></div>
+                        <h3 class="font-label-md text-label-md text-deep-maroon uppercase mb-2 tracking-widest">Research Interests</h3>
+                        <ul class="font-body-md text-body-md text-on-surface space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>Object Detection for UAVs</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-maritime-gold mt-1 material-symbols-outlined text-[18px]">memory</span>
+                                <span>SLAM in Dynamic Environments</span>
+                            </li>
+                        </ul>
+                        <div class="mt-auto flex gap-4">
+                            <button class="border border-deep-maroon text-deep-maroon px-4 py-2 font-label-md text-[12px] rounded uppercase hover:bg-deep-maroon hover:text-white transition-colors">View Profile</button>
+                            <button class="flex items-center justify-center w-10 h-10 border border-stone-gray rounded hover:bg-stone-gray transition-colors">
+<span class="material-symbols-outlined text-deep-maroon">mail</span>
+</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Faculty Card 6 (Joining the Faculty) -->
+                <article class="faculty-card bg-surface-container-low border border-dashed border-stone-gray border-t-4 border-t-stone-gray overflow-hidden flex flex-col transition-all hover:border-maritime-gold group justify-center items-center py-12 px-6">
+                    <span class="material-symbols-outlined text-[64px] text-outline mb-4">rocket_launch</span>
+                    <h2 class="font-headline-sm text-headline-sm text-outline mb-2">Joining our AI Hub?</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-center mb-6">
+                        We are currently seeking applications for distinguished academic positions in Intelligent Embedded Systems.
+                    </p>
+                    <button class="bg-deep-maroon text-white px-6 py-2 font-label-md text-label-md rounded uppercase hover:bg-primary transition-colors">View Openings</button>
+                </article>
+            </div>
+        </div>
+    </main>
+    <!-- Footer Section -->
+    <footer class="bg-ink-black dark:bg-on-background w-full py-stack-lg border-t-2 border-maritime-gold">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="flex flex-col gap-4">
+                <span class="font-headline-sm text-headline-sm text-maritime-gold">GM University</span>
+                <p class="font-caption text-caption text-stone-gray max-w-xs">
+                    Leading the way in digital transformation and AI innovation. Shaping the intelligent future.
+                </p>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-label-md text-white uppercase tracking-widest">Resources</h4>
+                <div class="flex flex-col gap-2">
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold transition-colors" href="#">AI Labs Map</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold transition-colors" href="#">Faculty Directory</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold transition-colors" href="#">Ethics Policy</a>
+                    <a class="font-body-md text-body-md text-stone-gray hover:text-white hover:underline decoration-maritime-gold transition-colors" href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-label-md text-white uppercase tracking-widest">Connect</h4>
+                <div class="flex gap-4">
+                    <a class="text-stone-gray hover:text-maritime-gold transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+                    <a class="text-stone-gray hover:text-maritime-gold transition-colors" href="#"><span class="material-symbols-outlined">group</span></a>
+                    <a class="text-stone-gray hover:text-maritime-gold transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+                </div>
+                <p class="font-caption text-caption text-stone-gray mt-4">
+                    © 2024 GM University. All Rights Reserved. Department of IoT with AI.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Interaction for search highlighting
+        const searchInput = document.querySelector('input[type="text"]');
+        const cards = document.querySelectorAll('.faculty-card');
+
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            cards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                if (text.includes(term)) {
+                    card.style.display = 'flex';
+                    card.style.opacity = '1';
+                } else {
+                    card.style.opacity = '0.2';
+                    setTimeout(() => {
+                        if (card.style.opacity === '0.2') card.style.display = 'none';
+                    }, 300);
+                }
+            });
+        });
+
+        // Reset search
+        searchInput.addEventListener('blur', (e) => {
+            if (e.target.value === '') {
+                cards.forEach(card => {
+                    card.style.display = 'flex';
+                    card.style.opacity = '1';
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
